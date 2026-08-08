@@ -1,12 +1,21 @@
-# main.py - Versión 3: Cálculo del promedio
+# main.py - Versión 4: Validación de datos
 print("=== Calculadora de Promedios ===")
 
-nombre = input("Ingrese el nombre del estudiante: ")
-nota1 = float(input("Ingrese la nota 1: "))
-nota2 = float(input("Ingrese la nota 2: "))
-nota3 = float(input("Ingrese la nota 3: "))
+def solicitar_nota(mensaje):
+    while True:
+        try:
+            nota = float(input(mensaje))
+            if 0 <= nota <= 10:
+                return nota
+            print("Error: La nota debe estar entre 0 y 10.")
+        except ValueError:
+            print("Error: Ingrese un número válido.")
 
-# Cálculo y salida
+nombre = input("Ingrese el nombre del estudiante: ")
+nota1 = solicitar_nota("Ingrese la nota 1 (0-10): ")
+nota2 = solicitar_nota("Ingrese la nota 2 (0-10): ")
+nota3 = solicitar_nota("Ingrese la nota 3 (0-10): ")
+
 promedio = (nota1 + nota2 + nota3) / 3
 print(f"El promedio de {nombre} es: {promedio:.2f}")
 
