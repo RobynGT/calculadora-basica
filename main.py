@@ -1,3 +1,7 @@
-# main.py - Versión 1: Estructura base
+# main.py - Versión 2: Captura de datos
 print("=== Calculadora de Promedios ===")
-print("Proyecto iniciado.")
+
+nombre = input("Ingrese el nombre del estudiante: ")
+nota1 = float(input("Ingrese la nota 1: "))
+nota2 = float(input("Ingrese la nota 2: "))
+nota3 = float(input("Ingrese la nota 3: "))
