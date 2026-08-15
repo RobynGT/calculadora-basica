@@ -9,3 +9,5 @@ Aplicación CLI en Python para el cálculo y validación de notas académicas de
 ```bash
 python main.py
 ```
+## Actualizaci�n
+Cambio realizado en la rama feature/nueva-funcionalidad.
